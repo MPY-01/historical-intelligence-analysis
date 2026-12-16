@@ -4,9 +4,9 @@ title: "CIA's CAESAR, POLO, and ESAU Papers"
 
 # CIA's CAESAR, POLO, and ESAU Papers (Transcriptions)
 
-This site contains transcriptions and a browsable catalog of three CIA historical series from the Cold War era (1953–1973), which together were about 11,000 pages: **CAESAR**, **POLO**, and **ESAU**. These papers constitute remarkable in-depth analyses of decisionmaking in China, the Soviet Union, and the Sino-Soviet relationship during the 1950s, 60s, and 70s. 
+This site contains transcriptions and a browsable catalog of three CIA historical series from the Cold War era (1953–1973), which together were about 11,000 pages: **CAESAR**, **POLO**, and **ESAU**. These papers constitute remarkable in-depth analyses of decisionmaking in China, the Soviet Union, and the Sino-Soviet relationship during the 1950s, 60s, and 70s.
 
-The original declassified papers are available from CIA's website as PDF documents. I transcribed them into text to make the collection easier to search, quote, reuse. I particularly wanted to create text-only transcriptions to facilitate analysis using large language models.
+The CIA released [147 papers in this collection](https://www.cia.gov/resources/publications/the-caesar-polo-and-esau-papers/). I transcribed them into text to make the collection easier to search, quote, and reuse. I particularly wanted to create text-only transcriptions to facilitate analysis using large language models.
 
 For background and context, see ["Cold War Era Hard Target Analysis Of Soviet And Chinese Policy And Decision Making, 1953-1973"](./introduction.md), written by CIA historians in 2007. Dylan Levi King also [wrote an analysis](https://www.chinatalk.media/p/heretics-in-the-cia-predicting-the) of these materials in the January 24, 2024 edition of ChinaTalk, much of which is not paywalled.
 
@@ -16,13 +16,13 @@ Start with a series:
   - **[POLO](./polo/README.md)**: Chinese leadership politics and decisionmaking.
   - **[ESAU](./esau/README.md)**: The Sino-Soviet relationship.
 
-Inside each series you’ll find subfolders by **year** and a **Table of Contents** with links to transcripts and original PDFs.
+Inside each series you’ll find subfolders by **year** and a **Table of Contents** with links to transcripts and original PDFs. If a CIA link redirects to the Reading Room homepage, [The Black Vault](https://www.theblackvault.com/documentarchive/the-caesar-polo-and-esau-papers/) also hosts scans of the collection.
 
 ## Catalog
-The master catalog is **[`catalog/catalog.csv`](./catalog/catalog.csv)** with fields like `title`, `publication_date`, `producing_office`, `original_classification`, `page_count`, and the `source_url`.
+The [master catalog](./catalog/catalog.csv) lists `title`, `publication_date`, `producing_office`, `url`, `page_count`, `original_classification`, and `filename`. The CSV field `url` corresponds to `source_url` in each transcript. The catalog includes the 147 papers, the [introduction](./introduction.md) (`overview.pdf`), and a separate index (`index.pdf`) with no transcript.
 
 ## Provenance & caveats
-- Transcriptions were produced via OCR; expect occasional mistakes. If you spot significant errors, feel free to open an issue or suggest a fix [on the GitHub repo that this site mirrors.](https://github.com/MPY-01/Caesar-Polo-Esau/)
+- I used Gemini 2.5 Flash for OCR. Some names use modern spellings, and some passages may be missing or repeated. Check the scan before quoting. To report an error, [open a GitHub issue](https://github.com/MPY-01/historical-intelligence-analysis/issues).
 - Document metadata in each Markdown file comes from the catalog and/or source PDF metadata where available.
 - Filenames/IDs follow the original CIA series conventions, e.g. `esau-13`, `polo-34`, etc.
 
@@ -52,7 +52,6 @@ The master catalog is **[`catalog/catalog.csv`](./catalog/catalog.csv)** with fi
 | Differences In Temperament Among Soviet Leaders As Shown By Their Approach To Policy Issues 1945 - 1957 | CAESAR | [caesar-18](caesar/1957/caesar-18.md) | 42 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/caesar-18.pdf) | 1957 |
 | The Commune: Conception And Experimentation | ESAU | [esau-02](esau/1958/esau-02.md) | 25 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/esau-02.pdf) | 1958 |
 | From The January Plenum To The July Plenum (1955) - Antecedents And Aftermath Of Malenkov'S Resignation From The Premiership | CAESAR | [caesar-19](caesar/1958/caesar-19.md) | 57 | Secret | [PDF](https://www.cia.gov/readingroom/docs/caesar-19.pdf) | 1958 |
-| The Caesar, Polo, And Esau Papers |  | [introduction](introduction.md) | 7 | UNCLASSIFIED | [PDF](https://www.cia.gov/readingroom/docs/index.pdf) | 1958 |
 | From The July Plenum (1955) To The 20Th Party Congress -- Antecedents And Aftermath Of Malenkov'S Resignation From The Premiership | CAESAR | [caesar-20](caesar/1958/caesar-20.md) | 69 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/caesar-20.pdf) | 1958 |
 | The Tie That Binds - Soviet Intrabloc Relations | CAESAR | [caesar-21](caesar/1958/caesar-21.md) | 55 | CONFIDENTIAL | [PDF](https://www.cia.gov/readingroom/docs/caesar-21.pdf) | 1958 |
 | The Failure Of The Soviet-Yugoslav Rapprochement | CAESAR | [caesar-22](caesar/1958/caesar-22.md) | 26 | Secret | [PDF](https://www.cia.gov/readingroom/docs/caesar-22.pdf) | 1958 |
