@@ -1,6 +1,6 @@
 ---
 id: polo-18
-title: "Ten Years Of Chinese Communist Foreign Policy Section Ii: South And Southeast Asia"
+title: "Ten Years Of Chinese Communist Foreign Policy Section II: South And Southeast Asia"
 publication_date: '1968-04-09'
 producing_office: RSS
 original_classification: SECRET

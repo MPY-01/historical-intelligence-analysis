@@ -1,6 +1,6 @@
 ---
 id: caesar-25
-title: The/Soviet History Of World War Ii
+title: The/Soviet History Of World War II
 publication_date: '1959-10-28'
 producing_office: Office of Current Intelligence
 original_classification: Official Use Only

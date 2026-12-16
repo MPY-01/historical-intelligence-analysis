@@ -1,6 +1,6 @@
 ---
 id: esau-45
-title: "The Prussian Heresy: Ulbricht'S Evolving System"
+title: "The Prussian Heresy: Ulbricht's Evolving System"
 publication_date: '1970-06-29'
 producing_office: RSS
 original_classification: Secret

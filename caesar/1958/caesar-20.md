@@ -1,6 +1,6 @@
 ---
 id: caesar-20
-title: From The July Plenum (1955) To The 20Th Party Congress -- Antecedents And Aftermath Of Malenkov'S Resignation From The Premiership
+title: From The July Plenum (1955) To The 20th Party Congress -- Antecedents And Aftermath Of Malenkov's Resignation From The Premiership
 publication_date: '1958-06-19'
 producing_office: Office of Current Intelligence
 original_classification: Top Secret

@@ -1,6 +1,6 @@
 ---
 id: polo-04
-title: 'Mao Tse-Tung And Historical Materialism, Iii. "Contradictions" In A "Socialist" Society'
+title: 'Mao Tse-Tung And Historical Materialism, III. "Contradictions" In A "Socialist" Society'
 publication_date: '1961-10-20'
 producing_office: Office of Current Intelligence
 original_classification: Official Use Only

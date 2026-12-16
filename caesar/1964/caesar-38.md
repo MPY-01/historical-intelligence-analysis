@@ -1,6 +1,6 @@
 ---
 id: caesar-38
-title: The Higher Military Council Of The Ussr
+title: The Higher Military Council Of The USSR
 publication_date: '1964-07-20'
 producing_office: RSS
 original_classification: Secret

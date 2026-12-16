@@ -1,6 +1,6 @@
 ---
 id: caesar-49
-title: Brezhnev'S Struggle For Dominance
+title: Brezhnev's Struggle For Dominance
 publication_date: '1969-12-05'
 producing_office: RSS
 original_classification: Secret

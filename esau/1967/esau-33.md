@@ -1,6 +1,6 @@
 ---
 id: esau-33
-title: The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev'S Fall (Part 1)
+title: The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev's Fall (Part 1)
 publication_date: '1967-09-01'
 producing_office: RSS
 original_classification: Top Secret

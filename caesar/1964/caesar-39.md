@@ -1,6 +1,6 @@
 ---
 id: caesar-39
-title: The Military And The Succession Problem In The Ussr
+title: The Military And The Succession Problem In The USSR
 publication_date: '1964-11-05'
 producing_office: RSS
 original_classification: Secret

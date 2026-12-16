@@ -1,6 +1,6 @@
 ---
 id: polo-23
-title: "Factionalism In The Central Committee: Mao'S Opposition Since 1949"
+title: "Factionalism In The Central Committee: Mao's Opposition Since 1949"
 publication_date: '1968-09-19'
 producing_office: RSS
 original_classification: CONFIDENTIAL

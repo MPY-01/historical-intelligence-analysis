@@ -1,6 +1,6 @@
 ---
 id: caesar-15
-title: The Suez Crisis--A Test For The Ussr'S Middle Eastern Policy
+title: The Suez Crisis--A Test For The USSR's Middle Eastern Policy
 publication_date: '1957-01-03'
 producing_office: Office of Current Intelligence
 original_classification: Top Secret

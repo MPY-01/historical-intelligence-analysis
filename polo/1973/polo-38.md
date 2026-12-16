@@ -1,6 +1,6 @@
 ---
 id: polo-38
-title: China'S Regional And Provincial Leaders The Purge Of The Military, The Rise Of Old Party Cadres
+title: China's Regional And Provincial Leaders The Purge Of The Military, The Rise Of Old Party Cadres
 publication_date: '1973-07-01'
 producing_office: RSS
 original_classification: Secret

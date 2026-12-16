@@ -1,6 +1,6 @@
 ---
 id: polo-21
-title: "Mao'S Red Guard Diplomacy: 1967"
+title: "Mao's Red Guard Diplomacy: 1967"
 publication_date: '1968-06-21'
 producing_office: RSS
 original_classification: Secret

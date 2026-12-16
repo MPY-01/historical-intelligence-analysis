@@ -1,6 +1,6 @@
 ---
 id: caesar-05
-title: Melnikov'S Removal In The Ukraine
+title: Melnikov's Removal In The Ukraine
 publication_date: '1953-07-17'
 producing_office: Office of Current Intelligence
 original_classification: Top Secret

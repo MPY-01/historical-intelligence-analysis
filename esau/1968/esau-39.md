@@ -1,6 +1,6 @@
 ---
 id: esau-39
-title: Kim Il-Sung'S New Military Adventurism
+title: Kim Il-Sung's New Military Adventurism
 publication_date: '1968-11-26'
 producing_office: UNKNOWN
 original_classification: Top Secret

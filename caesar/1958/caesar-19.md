@@ -1,6 +1,6 @@
 ---
 id: caesar-19
-title: From The January Plenum To The July Plenum (1955) - Antecedents And Aftermath Of Malenkov'S Resignation From The Premiership
+title: From The January Plenum To The July Plenum (1955) - Antecedents And Aftermath Of Malenkov's Resignation From The Premiership
 publication_date: '1958-03-12'
 producing_office: OFFICE OF CURRENT INTELLIGENCE
 original_classification: Secret
