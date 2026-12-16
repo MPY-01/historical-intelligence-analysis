@@ -1,6 +1,6 @@
 ---
 id: caesar-23
-title: Party-Military Relations In The Ussr And The Fall Of Marshal Zhukov
+title: Party-Military Relations In The USSR And The Fall Of Marshal Zhukov
 publication_date: '1959-06-08'
 producing_office: Office of Current Intelligence
 original_classification: Secret

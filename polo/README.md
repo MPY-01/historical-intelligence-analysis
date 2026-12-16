@@ -3,9 +3,9 @@
 | Title | Transcription | Pages | Classification | Original PDF | Year |
 |---|---|---:|---|---|:--:|
 | Mao Tse-Tung And Historical Materialism | [polo-01](./1961/polo-01.md) | 32 | Official Use Only | [PDF](https://www.cia.gov/readingroom/docs/polo-01.pdf) | 1961 |
-| Mao Tse-Tung And Historical Materialism Ii. The State Form ("People's Democratic Dictatorship") | [polo-02](./1961/polo-02.md) | 25 | Official Use Only | [PDF](https://www.cia.gov/readingroom/docs/polo-02.pdf) | 1961 |
-| Mao Tse-Tung And Historical Materialism Iv. The "Transition To Socialism" | [polo-03](./1961/polo-03.md) | 34 | Official Use Only | [PDF](https://www.cia.gov/readingroom/docs/polo-03.pdf) | 1961 |
-| Mao Tse-Tung And Historical Materialism, Iii. "Contradictions" In A "Socialist" Society | [polo-04](./1961/polo-04.md) | 25 | Official Use Only | [PDF](https://www.cia.gov/readingroom/docs/polo-04.pdf) | 1961 |
+| Mao Tse-Tung And Historical Materialism II. The State Form ("People's Democratic Dictatorship") | [polo-02](./1961/polo-02.md) | 25 | Official Use Only | [PDF](https://www.cia.gov/readingroom/docs/polo-02.pdf) | 1961 |
+| Mao Tse-Tung And Historical Materialism IV. The "Transition To Socialism" | [polo-03](./1961/polo-03.md) | 34 | Official Use Only | [PDF](https://www.cia.gov/readingroom/docs/polo-03.pdf) | 1961 |
+| Mao Tse-Tung And Historical Materialism, III. "Contradictions" In A "Socialist" Society | [polo-04](./1961/polo-04.md) | 25 | Official Use Only | [PDF](https://www.cia.gov/readingroom/docs/polo-04.pdf) | 1961 |
 | The Chinese Communist Leadership, 1958-1961 | [polo-05](./1961/polo-05.md) | 126 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-05.pdf) | 1961 |
 | The Decline Of Mao Tse-Tung | [polo-06](./1962/polo-06.md) | 32 | Confidential | [PDF](https://www.cia.gov/readingroom/docs/polo-06.pdf) | 1962 |
 | The Sino-Indian Border Dispute Section 1: 1950-59 | [polo-07](./1963/polo-07.md) | 54 | TOP SECRET | [PDF](https://www.cia.gov/readingroom/docs/polo-07.pdf) | 1963 |
@@ -19,17 +19,17 @@
 | The P.L.A. And The "Cultural Revolution" | [polo-15](./1967/polo-15.md) | 198 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/polo-15.pdf) | 1967 |
 | Ten Years Of Chinese Communist Foreign Policy Section I: Policy Toward The U.S. And The Diplomatic Isolation Of Taipei | [polo-16](./1967/polo-16.md) | 154 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-16.pdf) | 1967 |
 | Ten Years Of Chinese Communist Foreign Policy South And Southeast Asia | [polo-17](./1968/polo-17.md) | 24 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/polo-17.pdf) | 1968 |
-| Ten Years Of Chinese Communist Foreign Policy Section Ii: South And Southeast Asia | [polo-18](./1968/polo-18.md) | 184 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/polo-18.pdf) | 1968 |
+| Ten Years Of Chinese Communist Foreign Policy Section II: South And Southeast Asia | [polo-18](./1968/polo-18.md) | 184 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/polo-18.pdf) | 1968 |
 | Mao's "Cultural Revolution" In 1967: The Struggle To "Seize Power" | [polo-19](./1968/polo-19.md) | 49 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-19.pdf) | 1968 |
 | Red Guard And Revolutionary Rebel Organizations In Communist China (A Research Aid) | [polo-20](./1968/polo-20.md) | 71 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-20.pdf) | 1968 |
-| Mao's "Cultural Revolution" Iii. The Purge Of The P.L.A. And The Stardom Of Madame Mao | [polo-22](./1968/polo-22.md) | 83 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-22.pdf) | 1968 |
+| Mao's "Cultural Revolution" III. The Purge Of The P.L.A. And The Stardom Of Madame Mao | [polo-22](./1968/polo-22.md) | 83 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-22.pdf) | 1968 |
 | Mao's Red Guard Diplomacy: 1967 | [polo-21](./1968/polo-21.md) | 37 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-21.pdf) | 1968 |
 | Factionalism In The Central Committee: Mao's Opposition Since 1949 | [polo-23](./1968/polo-23.md) | 38 | CONFIDENTIAL | [PDF](https://www.cia.gov/readingroom/docs/polo-23.pdf) | 1968 |
 | The Role Of The Red Guards And Revolutionary Rebels In Mao's Cultural Revolution | [polo-24](./1968/polo-24.md) | 192 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-24.pdf) | 1968 |
 | The Role Of The Red Guards And Revolutionary Rebels In Mao's Cultural Revolution | [polo-25](./1968/polo-25.md) | 17 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-25.pdf) | 1968 |
 | The Cultural Revolution And Education In Communist China | [polo-26](./1969/polo-26.md) | 97 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-26.pdf) | 1969 |
 | The Cultural Revolution And The Ninth Party Congress | [polo-27](./1969/polo-27.md) | 40 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/polo-27.pdf) | 1969 |
-| Communist China: The Political Security Apparatus Ii. Destruction And Reconstruction, 1965-1969 | [polo-28](./1969/polo-28.md) | 94 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-28.pdf) | 1969 |
+| Communist China: The Political Security Apparatus II. Destruction And Reconstruction, 1965-1969 | [polo-28](./1969/polo-28.md) | 94 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-28.pdf) | 1969 |
 | Lin Piao And The Great Helmsman | [polo-29](./1970/polo-29.md) | 31 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-29.pdf) | 1970 |
 | The Cultural Revolution And The New Political System In China | [polo-30](./1970/polo-30.md) | 29 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-30.pdf) | 1970 |
 | Lin Piao And The Structure Of Power | [polo-31](./1970/polo-31.md) | 74 | Secret | [PDF](https://www.cia.gov/readingroom/docs/polo-31.pdf) | 1970 |

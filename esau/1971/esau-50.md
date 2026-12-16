@@ -1,6 +1,6 @@
 ---
 id: esau-50
-title: Soviet Thinking About The Danger Of A Sino-Us Rapprochement
+title: Soviet Thinking About The Danger Of A Sino-US Rapprochement
 publication_date: '1971-02-01'
 producing_office: UNKNOWN
 original_classification: Top Secret

@@ -1,6 +1,6 @@
 ---
 id: caesar-33
-title: Khrushchev'S Role In The Current Controversy Over Soviet Defense Policy
+title: Khrushchev's Role In The Current Controversy Over Soviet Defense Policy
 publication_date: '1963-06-17'
 producing_office: OCI
 original_classification: Secret

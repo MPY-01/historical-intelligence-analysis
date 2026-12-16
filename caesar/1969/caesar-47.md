@@ -1,6 +1,6 @@
 ---
 id: caesar-47
-title: "Institute For The Usa: The Kremlin'S New Approach To America-Watching"
+title: "Institute For The USA: The Kremlin's New Approach To America-Watching"
 publication_date: '1969-10-08'
 producing_office: HR
 original_classification: Secret

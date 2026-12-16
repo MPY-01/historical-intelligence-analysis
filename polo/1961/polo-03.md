@@ -1,6 +1,6 @@
 ---
 id: polo-03
-title: 'Mao Tse-Tung And Historical Materialism Iv. The "Transition To Socialism"'
+title: 'Mao Tse-Tung And Historical Materialism IV. The "Transition To Socialism"'
 publication_date: '1961-10-09'
 producing_office: Office of Current Intelligence
 original_classification: Official Use Only

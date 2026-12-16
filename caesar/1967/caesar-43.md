@@ -1,6 +1,6 @@
 ---
 id: caesar-43
-title: "Policy And Politics In The Cpsu Politburo: October 1964 To September 1967"
+title: "Policy And Politics In The CPSU Politburo: October 1964 To September 1967"
 publication_date: '1967-08-31'
 producing_office: RSS
 original_classification: Secret

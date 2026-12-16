@@ -1,6 +1,6 @@
 ---
 id: polo-37
-title: Peking'S Support Of Insurgencies In Southeast Asia
+title: Peking's Support Of Insurgencies In Southeast Asia
 publication_date: '1973-04-01'
 producing_office: RSS
 original_classification: Secret

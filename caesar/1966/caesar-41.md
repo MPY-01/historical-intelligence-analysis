@@ -1,6 +1,6 @@
 ---
 id: caesar-41
-title: The New Soviet Constitution And The Party-State Issue In Cpsu Politics, 1956-1966
+title: The New Soviet Constitution And The Party-State Issue In CPSU Politics, 1956-1966
 publication_date: '1966-07-21'
 producing_office: Research Staff
 original_classification: Secret

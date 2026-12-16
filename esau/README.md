@@ -34,27 +34,27 @@
 | Asian Communist Employment Of Negotiations As A Political Tactic | [esau-30](./1966/esau-30.md) | 55 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-30.pdf) | 1966 |
 | The Disintegration Of Japanese Communist Relations With Peking | [esau-31](./1966/esau-31.md) | 77 | CONFIDENTIAL | [PDF](https://www.cia.gov/readingroom/docs/esau-31.pdf) | 1966 |
 | The Sino-Soviet Dispute Within The Communist Movement In Latin America | [esau-32](./1967/esau-32.md) | 187 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-32.pdf) | 1967 |
-| The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev’S Fall (Part 3) | [esau-35](./1967/esau-35.md) | 206 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-35.pdf) | 1967 |
-| The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev'S Fall (Part 1) | [esau-33](./1967/esau-33.md) | 197 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-33.pdf) | 1967 |
-| The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev'S Fall (Part 2) | [esau-34](./1967/esau-34.md) | 161 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-34.pdf) | 1967 |
+| The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev’s Fall (Part 3) | [esau-35](./1967/esau-35.md) | 206 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-35.pdf) | 1967 |
+| The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev's Fall (Part 1) | [esau-33](./1967/esau-33.md) | 197 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-33.pdf) | 1967 |
+| The Sino-Soviet Struggle In The World Communist Movement Since Khrushchev's Fall (Part 2) | [esau-34](./1967/esau-34.md) | 161 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-34.pdf) | 1967 |
 | The Attitudes Of North Vietnamese Leaders Toward Fighting And Negotiating | [esau-36](./1968/esau-36.md) | 64 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/esau-36.pdf) | 1968 |
 | The Sino-Soviet Dispute On Aid To North Vietnam (1965-1968) | [esau-37](./1968/esau-37.md) | 33 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-37.pdf) | 1968 |
 | Annex: The Sino-Soviet Dispute On Aid To North Vietnam (1965-1968) | [esau-38](./1968/esau-38.md) | 122 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-38.pdf) | 1968 |
-| Kim Il-Sung'S New Military Adventurism | [esau-39](./1968/esau-39.md) | 59 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-39.pdf) | 1968 |
+| Kim Il-Sung's New Military Adventurism | [esau-39](./1968/esau-39.md) | 59 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-39.pdf) | 1968 |
 | Indonesia—1965 The Coup That Backfired | [esau-40](./1968/esau-40.md) | 356 | UNKNOWN | [PDF](https://www.cia.gov/readingroom/docs/esau-40.pdf) | 1968 |
 | The Struggle In The Polish Leadership And The Revolt Of The Apparat | [esau-41](./1969/esau-41.md) | 64 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-41.pdf) | 1969 |
 | The Committed Church And Change In Latin America | [esau-42](./1969/esau-42.md) | 60 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/esau-42.pdf) | 1969 |
 | Czechoslovakia: The Problem Of Soviet Control | [esau-43](./1970/esau-43.md) | 66 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-43.pdf) | 1970 |
 | The Evolution Of Soviet Policy In The Sino-Soviet Border Dispute | [esau-44](./1970/esau-44.md) | 101 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-44.pdf) | 1970 |
-| The Prussian Heresy: Ulbricht'S Evolving System | [esau-45](./1970/esau-45.md) | 60 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-45.pdf) | 1970 |
+| The Prussian Heresy: Ulbricht's Evolving System | [esau-45](./1970/esau-45.md) | 60 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-45.pdf) | 1970 |
 | Yugoslavia: The Outworn Structure | [esau-46](./1970/esau-46.md) | 72 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-46.pdf) | 1970 |
 | Fedayeen -- "Men Of Sacrifice" | [esau-47](./1970/esau-47.md) | 55 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-47.pdf) | 1970 |
 | The Fedayeen | [esau-49](./1971/esau-49.md) | 107 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-49.pdf) | 1971 |
 | The Growth Of The Soviet Commitment In The Middle East | [esau-48](./1971/esau-48.md) | 182 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-48.pdf) | 1971 |
-| Soviet Thinking About The Danger Of A Sino-Us Rapprochement | [esau-50](./1971/esau-50.md) | 75 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-50.pdf) | 1971 |
+| Soviet Thinking About The Danger Of A Sino-US Rapprochement | [esau-50](./1971/esau-50.md) | 75 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-50.pdf) | 1971 |
 | Peking And The Burmese Communists: The Perils And Profits Of Insurgency | [esau-52](./1971/esau-52.md) | 140 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-52.pdf) | 1971 |
 | The Polish Question: East Germany | [esau-51](./1971/esau-51.md) | 65 | SECRET | [PDF](https://www.cia.gov/readingroom/docs/esau-51.pdf) | 1971 |
 | Communism And Cambodia | [esau-53](./1972/esau-53.md) | 130 | Top Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-53.pdf) | 1972 |
 | Communism And Cambodia | [esau-54](./1972/esau-54.md) | 106 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-54.pdf) | 1972 |
-| "Finlandization" In Action: Helsinki'S Experience With Moscow | [esau-55](./1972/esau-55.md) | 130 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-55.pdf) | 1972 |
+| "Finlandization" In Action: Helsinki's Experience With Moscow | [esau-55](./1972/esau-55.md) | 130 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-55.pdf) | 1972 |
 | Soviet Expectations Of A European Security Conference | [esau-56](./1972/esau-56.md) | 40 | Secret | [PDF](https://www.cia.gov/readingroom/docs/esau-56.pdf) | 1972 |

@@ -1,6 +1,6 @@
 ---
 id: polo-24
-title: The Role Of The Red Guards And Revolutionary Rebels In Mao'S Cultural Revolution
+title: The Role Of The Red Guards And Revolutionary Rebels In Mao's Cultural Revolution
 publication_date: '1968-11-01'
 producing_office: UNKNOWN
 original_classification: Top Secret

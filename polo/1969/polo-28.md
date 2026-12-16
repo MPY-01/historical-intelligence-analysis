@@ -1,6 +1,6 @@
 ---
 id: polo-28
-title: "Communist China: The Political Security Apparatus Ii. Destruction And Reconstruction, 1965-1969"
+title: "Communist China: The Political Security Apparatus II. Destruction And Reconstruction, 1965-1969"
 publication_date: '1969-11-28'
 producing_office: RSS
 original_classification: Secret
